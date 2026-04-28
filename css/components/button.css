@@ -1,0 +1,11 @@
+.btn-blue{
+background:#1D4ED8;
+padding:15px 28px;
+color:white;
+border-radius:8px;
+font-weight:600;
+}
+
+.btn-blue:hover{
+background:#2563EB;
+}

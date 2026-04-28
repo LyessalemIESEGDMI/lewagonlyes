@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500&display=swap");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+
+body{
+font-family:'Inter', sans-serif;
+font-size:18px;
+margin:0px;
+background:#F4F7FB;
+color:#0F172A;
+}
+
+h1,h2,h3{
+font-family:'Space Grotesk', sans-serif;
+font-weight:700;
+}
+
+h1{
+font-size:56px;
+line-height:1.1;
+}
+
+h2{
+font-size:34px;
+color:#1D4ED8;
+}
+
+h3{
+font-size:24px;
+}
+
+a{
+text-decoration:none;
+}
+
+.container{
+width:900px;
+margin:0 auto;
+}
